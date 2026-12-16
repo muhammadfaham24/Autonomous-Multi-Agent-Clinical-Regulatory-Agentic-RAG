@@ -1,0 +1,10 @@
+# Core runtime (offline-capable; all models run on CPU)
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3
+sentence-transformers>=3.0
+torch>=2.2
+matplotlib>=3.7
+
+# Development / test
+pytest>=7.4

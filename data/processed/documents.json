@@ -1,0 +1,1428 @@
+[
+  {
+    "doc_id": "FDA-LBL-001",
+    "title": "FDA Prescribing Information: rivaroxaban",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2026-04-29",
+    "published_date": "2026-04-29",
+    "version": "11",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "rivaroxaban"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22rivaroxaban%22",
+    "extra": {
+      "brand_names": [
+        "Rivaroxaban"
+      ],
+      "set_id": "122e6f78-067b-9065-adb2-ec7fec9f008e",
+      "manufacturer": "Dr.Reddy's Laboratories, Inc."
+    },
+    "n_chunks": 33,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "FDA-LBL-002",
+    "title": "FDA Prescribing Information: ELIQUIS (apixaban)",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2026-12-04",
+    "published_date": "2026-12-04",
+    "version": "3",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "apixaban"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22apixaban%22",
+    "extra": {
+      "brand_names": [
+        "ELIQUIS"
+      ],
+      "set_id": "7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e",
+      "manufacturer": "REMEDYREPACK INC."
+    },
+    "n_chunks": 39,
+    "n_tables": 2
+  },
+  {
+    "doc_id": "FDA-LBL-003",
+    "title": "FDA Prescribing Information: dabigatran etexilate",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2025-11-20",
+    "published_date": "2025-11-20",
+    "version": "3",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "dabigatran etexilate"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22dabigatran etexilate%22",
+    "extra": {
+      "brand_names": [
+        "Dabigatran Etexilate"
+      ],
+      "set_id": "13649035-a498-4e31-a7ea-8b18cedceca7",
+      "manufacturer": "Alembic Pharmaceuticals Limited"
+    },
+    "n_chunks": 42,
+    "n_tables": 7
+  },
+  {
+    "doc_id": "FDA-LBL-004",
+    "title": "FDA Prescribing Information: enoxaparin sodium",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2024-06-21",
+    "published_date": "2024-06-21",
+    "version": "3",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "enoxaparin sodium"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22enoxaparin sodium%22",
+    "extra": {
+      "brand_names": [
+        "Enoxaparin Sodium"
+      ],
+      "set_id": "014c6710-f2c4-fd1e-e063-6394a90ae525",
+      "manufacturer": "NorthStar RxLLC"
+    },
+    "n_chunks": 27,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "FDA-LBL-005",
+    "title": "FDA Prescribing Information: ZITUVIMET (sitagliptin and metformin hydrochloride)",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2026-08-12",
+    "published_date": "2026-08-12",
+    "version": "6",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "sitagliptin",
+      "metformin hydrochloride"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sitagliptin and metformin hydrochloride%22",
+    "extra": {
+      "brand_names": [
+        "ZITUVIMET"
+      ],
+      "set_id": "0098dec4-f0e5-45d5-8aa4-5d0faf9ab142",
+      "manufacturer": "Zydus Lifesciences Limited"
+    },
+    "n_chunks": 34,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "FDA-LBL-006",
+    "title": "FDA Prescribing Information: JANUVIA (sitagliptin)",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2026-07-08",
+    "published_date": "2026-07-08",
+    "version": "14",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "sitagliptin"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sitagliptin%22",
+    "extra": {
+      "brand_names": [
+        "JANUVIA"
+      ],
+      "set_id": "194c3718-5eb5-4cf5-85d0-2bb1ed8293b8",
+      "manufacturer": "A-S Medication Solutions"
+    },
+    "n_chunks": 22,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "FDA-LBL-007",
+    "title": "FDA Prescribing Information: gabapentin",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2025-12-04",
+    "published_date": "2025-12-04",
+    "version": "1",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "gabapentin"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22gabapentin%22",
+    "extra": {
+      "brand_names": [
+        "Gabapentin"
+      ],
+      "set_id": "021329d0-7d32-4fd8-81bf-a8b0d8b49e43",
+      "manufacturer": "Precision Dose, Inc."
+    },
+    "n_chunks": 33,
+    "n_tables": 3
+  },
+  {
+    "doc_id": "FDA-LBL-008",
+    "title": "FDA Prescribing Information: pregabalin",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2025-09-23",
+    "published_date": "2025-09-23",
+    "version": "104",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "pregabalin"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22pregabalin%22",
+    "extra": {
+      "brand_names": [
+        "PREGABALIN"
+      ],
+      "set_id": "0101cd1f-4a95-40e9-86a8-ccde8d656e3d",
+      "manufacturer": "Bryant Ranch Prepack"
+    },
+    "n_chunks": 35,
+    "n_tables": 4
+  },
+  {
+    "doc_id": "FDA-LBL-009",
+    "title": "FDA Prescribing Information: vancomycin hydrochloride",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2025-12-23",
+    "published_date": "2025-12-23",
+    "version": "3",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "vancomycin hydrochloride"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22vancomycin hydrochloride%22",
+    "extra": {
+      "brand_names": [
+        "Vancomycin Hydrochloride"
+      ],
+      "set_id": "0543b2b5-b1c7-4ad6-b38c-3be0086f0e06",
+      "manufacturer": "GLENMARK PHARMACEUTICALS INC., USA"
+    },
+    "n_chunks": 31,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "FDA-LBL-010",
+    "title": "FDA Prescribing Information: Gentamicin Sulfate in Sodium Chloride (gentamicin sulfate)",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2023-01-26",
+    "published_date": "2023-01-26",
+    "version": "21",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "gentamicin sulfate"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22gentamicin sulfate%22",
+    "extra": {
+      "brand_names": [
+        "Gentamicin Sulfate in Sodium Chloride"
+      ],
+      "set_id": "449c9a41-d61e-49fd-b5e3-d76f74b92acf",
+      "manufacturer": "Baxter Healthcare Corporation"
+    },
+    "n_chunks": 24,
+    "n_tables": 2
+  },
+  {
+    "doc_id": "FDA-LBL-011",
+    "title": "FDA Prescribing Information: colchicine",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2024-08-14",
+    "published_date": "2024-08-14",
+    "version": "107",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "colchicine"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22colchicine%22",
+    "extra": {
+      "brand_names": [
+        "colchicine"
+      ],
+      "set_id": "11a62c34-db88-4a79-81a1-59b316d41d66",
+      "manufacturer": "Bryant Ranch Prepack"
+    },
+    "n_chunks": 28,
+    "n_tables": 3
+  },
+  {
+    "doc_id": "FDA-LBL-012",
+    "title": "FDA Prescribing Information: allopurinol",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2024-07-08",
+    "published_date": "2024-07-08",
+    "version": "103",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "allopurinol"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22allopurinol%22",
+    "extra": {
+      "brand_names": [
+        "Allopurinol"
+      ],
+      "set_id": "005048dd-844f-468c-bf56-1a09727e3477",
+      "manufacturer": "Bryant Ranch Prepack"
+    },
+    "n_chunks": 42,
+    "n_tables": 7
+  },
+  {
+    "doc_id": "FDA-LBL-013",
+    "title": "FDA Prescribing Information: digoxin",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2024-09-04",
+    "published_date": "2024-09-04",
+    "version": "100",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "digoxin"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22digoxin%22",
+    "extra": {
+      "brand_names": [
+        "Digoxin"
+      ],
+      "set_id": "03612934-62f4-4002-85af-6c66cd172acb",
+      "manufacturer": "Bryant Ranch Prepack"
+    },
+    "n_chunks": 43,
+    "n_tables": 8
+  },
+  {
+    "doc_id": "FDA-LBL-014",
+    "title": "FDA Prescribing Information: lithium carbonate",
+    "category": "fda_label",
+    "authority": "FDA Approved Labeling",
+    "authority_rank": 2,
+    "effective_date": "2026-04-27",
+    "published_date": "2026-04-27",
+    "version": "1",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "openFDA drug label API (public domain)",
+    "is_synthetic": false,
+    "entities": [
+      "lithium carbonate"
+    ],
+    "tags": [
+      "fda_label",
+      "prescribing_information",
+      "drug_label"
+    ],
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22lithium carbonate%22",
+    "extra": {
+      "brand_names": [
+        "lithium carbonate"
+      ],
+      "set_id": "01c4facd-ed79-4078-ba33-2044de372d0f",
+      "manufacturer": "REMEDYREPACK INC."
+    },
+    "n_chunks": 35,
+    "n_tables": 2
+  },
+  {
+    "doc_id": "ADV-2025-01",
+    "title": "Rivaroxaban Renal Dosing Safety Update",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2025-11-03",
+    "published_date": "2025-11-03",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-002",
+      "SOP-PH-003"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-002 section 4 Table 3a rivaroxaban row; SOP-PH-003 section 4"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "rivaroxaban"
+    ],
+    "tags": [
+      "rivaroxaban",
+      "anticoagulation",
+      "renal",
+      "safety"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2025-02",
+    "title": "Metformin and Reduced Kidney Function: Revised Initiation and Dose Thresholds",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2025-06-15",
+    "published_date": "2025-06-15",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-002",
+      "SOP-PH-006"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-006 section 2 and 3; SOP-PH-002 section 5"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "metformin"
+    ],
+    "tags": [
+      "metformin",
+      "diabetes",
+      "renal",
+      "safety"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2025-03",
+    "title": "Apixaban Dose Reduction Criteria Clarification",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2025-08-12",
+    "published_date": "2025-08-12",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-003"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-003 section 3"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "apixaban"
+    ],
+    "tags": [
+      "apixaban",
+      "anticoagulation",
+      "renal",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2025-04",
+    "title": "Colchicine and CYP3A4 or P-glycoprotein Inhibitors: Revised Contraindication",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2025-09-30",
+    "published_date": "2025-09-30",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-017"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-017 section 3"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "colchicine",
+      "clarithromycin",
+      "diltiazem",
+      "verapamil"
+    ],
+    "tags": [
+      "colchicine",
+      "gout",
+      "interaction",
+      "safety"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2025-05",
+    "title": "NSAID Use in Chronic Kidney Disease: Revised Avoidance Threshold",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2025-10-01",
+    "published_date": "2025-10-01",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-020"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-020 section 2"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "ibuprofen",
+      "naproxen",
+      "ketorolac",
+      "diclofenac",
+      "celecoxib",
+      "nsaid"
+    ],
+    "tags": [
+      "nsaid",
+      "renal",
+      "aki",
+      "safety"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2025-06",
+    "title": "Allopurinol Initiation, Dose Limits and HLA-B*5801 Screening Update",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2025-07-07",
+    "published_date": "2025-07-07",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-018"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-018 section 2"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "allopurinol"
+    ],
+    "tags": [
+      "allopurinol",
+      "gout",
+      "renal",
+      "safety",
+      "hla"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2026-01",
+    "title": "Vancomycin Therapeutic Monitoring: Revised AUC Target and Loading Dose",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2026-02-20",
+    "published_date": "2026-02-20",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-011"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-011 section 2, 3 and 4"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "vancomycin"
+    ],
+    "tags": [
+      "vancomycin",
+      "antibiotic",
+      "tDM",
+      "safety"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2026-02",
+    "title": "Gabapentin Renal Dosing Update for Severe and End-Stage Kidney Disease",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2026-03-10",
+    "published_date": "2026-03-10",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-014",
+      "SOP-PH-002"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-014 section 2; SOP-PH-002 section 5 Table 3b gabapentin row"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "gabapentin"
+    ],
+    "tags": [
+      "gabapentin",
+      "renal",
+      "dosing",
+      "safety"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2026-03",
+    "title": "Digoxin Therapeutic Range and Renal Loading Dose Revision",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2026-01-22",
+    "published_date": "2026-01-22",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-015"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-015 section 3 and 4"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "digoxin"
+    ],
+    "tags": [
+      "digoxin",
+      "cardiology",
+      "renal",
+      "monitoring"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "ADV-2026-04",
+    "title": "Peri-contrast Metformin Hold and Hydration Thresholds Update",
+    "category": "regulatory_advisory",
+    "authority": "National Medicines Safety Advisory (synthetic)",
+    "authority_rank": 3,
+    "effective_date": "2026-04-05",
+    "published_date": "2026-04-05",
+    "version": "1.0",
+    "supersedes": [
+      "SOP-PH-010",
+      "SOP-PH-006"
+    ],
+    "supersedes_sections": [
+      "SOP-PH-010 section 2; SOP-PH-006 section 3"
+    ],
+    "source": "Synthetic regulatory advisory authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "metformin",
+      "iodinated contrast"
+    ],
+    "tags": [
+      "contrast",
+      "metformin",
+      "aki",
+      "safety"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-001",
+    "title": "Renal Function Assessment and Cockcroft-Gault Estimation",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2022-01-10",
+    "published_date": "2022-01-10",
+    "version": "2.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "renal function",
+      "crcl"
+    ],
+    "tags": [
+      "renal",
+      "assessment",
+      "definitions"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 2
+  },
+  {
+    "doc_id": "SOP-PH-002",
+    "title": "Renal Dose Adjustment Formulary for High-Alert Medications",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-04-10",
+    "published_date": "2023-04-10",
+    "version": "3.2",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "rivaroxaban",
+      "apixaban",
+      "dabigatran",
+      "enoxaparin",
+      "vancomycin",
+      "gentamicin",
+      "colchicine",
+      "allopurinol",
+      "digoxin",
+      "gabapentin",
+      "pregabalin"
+    ],
+    "tags": [
+      "renal",
+      "formulary",
+      "dosing",
+      "high-alert"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 6,
+    "n_tables": 3
+  },
+  {
+    "doc_id": "SOP-PH-003",
+    "title": "Anticoagulation Initiation and Management in Chronic Kidney Disease",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2022-11-20",
+    "published_date": "2022-11-20",
+    "version": "1.4",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "apixaban",
+      "rivaroxaban",
+      "dabigatran",
+      "enoxaparin",
+      "warfarin"
+    ],
+    "tags": [
+      "anticoagulation",
+      "renal",
+      "ckd",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 6,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-004",
+    "title": "Peri-procedural Anticoagulation Interruption and Bridging",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-06-01",
+    "published_date": "2023-06-01",
+    "version": "2.1",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "rivaroxaban",
+      "apixaban",
+      "dabigatran",
+      "enoxaparin",
+      "warfarin"
+    ],
+    "tags": [
+      "anticoagulation",
+      "procedure",
+      "perioperative"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-005",
+    "title": "Anticoagulation Reversal Protocol",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2024-01-15",
+    "published_date": "2024-01-15",
+    "version": "1.2",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "apixaban",
+      "rivaroxaban",
+      "dabigatran",
+      "enoxaparin",
+      "warfarin"
+    ],
+    "tags": [
+      "anticoagulation",
+      "reversal",
+      "bleeding",
+      "emergency"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-006",
+    "title": "Metformin Prescribing in Reduced Kidney Function",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2022-09-01",
+    "published_date": "2022-09-01",
+    "version": "1.1",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "metformin"
+    ],
+    "tags": [
+      "metformin",
+      "diabetes",
+      "renal",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-007",
+    "title": "Drug Interaction Screening: CYP3A4 and P-glycoprotein Perpetrators",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-08-22",
+    "published_date": "2023-08-22",
+    "version": "2.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "rivaroxaban",
+      "apixaban",
+      "dabigatran",
+      "clarithromycin",
+      "ketoconazole",
+      "rifampin",
+      "diltiazem",
+      "verapamil",
+      "amiodarone"
+    ],
+    "tags": [
+      "interaction",
+      "cyp3a4",
+      "pgp",
+      "anticoagulation"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-008",
+    "title": "Antimicrobial Renal Dosing Protocol",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-05-18",
+    "published_date": "2023-05-18",
+    "version": "1.3",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "cefepime",
+      "meropenem",
+      "levofloxacin",
+      "ciprofloxacin",
+      "piperacillin-tazobactam",
+      "trimethoprim-sulfamethoxazole"
+    ],
+    "tags": [
+      "antimicrobial",
+      "renal",
+      "dosing",
+      "infection"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-009",
+    "title": "Hyperkalemia Management in Adults",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2024-02-01",
+    "published_date": "2024-02-01",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "hyperkalemia",
+      "sodium zirconium cyclosilicate",
+      "calcium gluconate",
+      "insulin"
+    ],
+    "tags": [
+      "hyperkalemia",
+      "emergency",
+      "electrolyte"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-010",
+    "title": "Contrast-Induced Nephropathy Prevention",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-03-01",
+    "published_date": "2023-03-01",
+    "version": "1.2",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "metformin",
+      "iodinated contrast",
+      "sodium bicarbonate"
+    ],
+    "tags": [
+      "contrast",
+      "aki",
+      "prevention",
+      "renal"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-011",
+    "title": "Vancomycin AUC-Guided Dosing Protocol",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-01-15",
+    "published_date": "2023-01-15",
+    "version": "2.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "vancomycin"
+    ],
+    "tags": [
+      "vancomycin",
+      "antibiotic",
+      "tDM",
+      "renal",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-012",
+    "title": "Gentamicin Extended-Interval Dosing Protocol",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2022-08-08",
+    "published_date": "2022-08-08",
+    "version": "1.1",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "gentamicin"
+    ],
+    "tags": [
+      "gentamicin",
+      "antibiotic",
+      "renal",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-013",
+    "title": "Opioid Prescribing in Renal Impairment",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-09-12",
+    "published_date": "2023-09-12",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "morphine",
+      "fentanyl",
+      "hydromorphone",
+      "oxycodone",
+      "codeine",
+      "tramadol"
+    ],
+    "tags": [
+      "opioid",
+      "analgesia",
+      "renal",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-014",
+    "title": "Gabapentinoid Prescribing in Chronic Kidney Disease",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2022-02-14",
+    "published_date": "2022-02-14",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "gabapentin",
+      "pregabalin"
+    ],
+    "tags": [
+      "gabapentinoid",
+      "renal",
+      "dosing",
+      "neuropathy"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 2
+  },
+  {
+    "doc_id": "SOP-PH-015",
+    "title": "Digoxin Dosing and Serum Level Monitoring",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2022-06-01",
+    "published_date": "2022-06-01",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "digoxin"
+    ],
+    "tags": [
+      "digoxin",
+      "cardiology",
+      "renal",
+      "monitoring"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-016",
+    "title": "Lithium Monitoring and Renal Dose Adjustment",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-02-10",
+    "published_date": "2023-02-10",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "lithium"
+    ],
+    "tags": [
+      "lithium",
+      "psychiatry",
+      "renal",
+      "monitoring"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 6,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-017",
+    "title": "Colchicine Prescribing and Interaction Management",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2021-05-05",
+    "published_date": "2021-05-05",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "colchicine",
+      "clarithromycin",
+      "diltiazem",
+      "verapamil"
+    ],
+    "tags": [
+      "colchicine",
+      "gout",
+      "interaction",
+      "renal",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-018",
+    "title": "Allopurinol Initiation and HLA-B*5801 Screening",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2021-10-12",
+    "published_date": "2021-10-12",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "allopurinol"
+    ],
+    "tags": [
+      "allopurinol",
+      "gout",
+      "renal",
+      "dosing",
+      "hla"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-019",
+    "title": "Sitagliptin and Incretin Renal Dosing",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2023-07-01",
+    "published_date": "2023-07-01",
+    "version": "1.2",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "sitagliptin"
+    ],
+    "tags": [
+      "sitagliptin",
+      "diabetes",
+      "renal",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-020",
+    "title": "NSAID Avoidance and Renal Safety",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2021-08-19",
+    "published_date": "2021-08-19",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "ibuprofen",
+      "naproxen",
+      "ketorolac",
+      "diclofenac",
+      "celecoxib",
+      "nsaid"
+    ],
+    "tags": [
+      "nsaid",
+      "renal",
+      "aki",
+      "safety"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-021",
+    "title": "Pediatric and Geriatric Weight-Based Dosing",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2024-03-01",
+    "published_date": "2024-03-01",
+    "version": "1.1",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "vancomycin",
+      "gentamicin",
+      "enoxaparin",
+      "acetaminophen"
+    ],
+    "tags": [
+      "pediatric",
+      "geriatric",
+      "weight-based",
+      "dosing"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 5,
+    "n_tables": 1
+  },
+  {
+    "doc_id": "SOP-PH-022",
+    "title": "Medication Reconciliation and Renal Dose Alert Escalation",
+    "category": "hospital_sop",
+    "authority": "Hospital Pharmacy & Therapeutics Committee",
+    "authority_rank": 1,
+    "effective_date": "2024-04-01",
+    "published_date": "2024-04-01",
+    "version": "1.0",
+    "supersedes": [],
+    "supersedes_sections": [],
+    "source": "Synthetic hospital SOP authored for IE-473 CEP",
+    "is_synthetic": true,
+    "entities": [
+      "renal dose alert",
+      "medication reconciliation"
+    ],
+    "tags": [
+      "reconciliation",
+      "escalation",
+      "workflow",
+      "governance"
+    ],
+    "url": "",
+    "extra": {},
+    "n_chunks": 4,
+    "n_tables": 1
+  }
+]
